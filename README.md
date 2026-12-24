@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Jobayer Rahman</h1>
 <h3 align="center">A passionate Software Engineer</h3>
 
-- 🌱 I’m currently learning **AWS, Kubernetes and AGENT AI**
+- 🌱 I’m currently learning **Software Architecture, System Design And Production Engineering**
 
 - 📫 How to reach me **jobayerrahman0220@gmail.com**
 
